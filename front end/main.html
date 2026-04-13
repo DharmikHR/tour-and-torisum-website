@@ -1,0 +1,318 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <title>Toru & Travel</title>
+
+    <link rel="icon" href="image/logo-removebg-preview.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v2.1.6/css/unicons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+    <div class="overlay"></div>
+
+    <!-- nav bar -->
+    <header class="header">
+        <a href="#" class="logo"><i class="fas fa-hiking"></i> travel.com</a>
+        <nav class="navbar">
+            <div id="nav-close" class="fas fa-times"></div>
+            <a href="#home">home</a>
+            <a href="#category">Adventures</a>
+            <a href="#packages">packages</a>
+            <a href="#contact1">contact</a>
+            <span id="auth-buttons">
+                <a href="login.html" id="login-link">Login</a>
+                <a id="profile-link" class="profilebtn">Profile</a>
+            </span>
+            <div class="profile-dropdown">
+                <p>Hello, <span id="username"></span></p>
+                <a onclick="logout()" class="ddlogout">Logout</a>
+            </div>
+        </nav>
+        <a href="login.html" class="login-mobile">Login</a>
+    </header>
+    <!-- nav bar end -->
+
+
+    <!-- home page -->
+    <section class="home" id="home">
+
+        <div class="wrapper">
+
+            <div class="box" style="background: url(image/home1.jpg) no-repeat;">
+                <div class="content">
+                    <span>never stop</span>
+                    <h3>exploring</h3>
+                    <p>Travel.com offers best deals on India tour packages.</p>
+                    <a href="#category" class="btn">get started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- home page end -->
+
+
+    <!-- adventures section -->
+    <section class="category" id="category">
+
+        <div class="container">
+            <span class="tile">A</span>
+            <span class="tile">D</span>
+            <span class="tile">V</span>
+            <span class="tile">E</span>
+            <span class="tile">N</span>
+            <span class="tile">T</span>
+            <span class="tile">U</span>
+            <span class="tile">R</span>
+            <span class="tile">E</span>
+            <span class="tile">S</span>
+        </div><br><br>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="image/category-1.jpg" alt="BungeeJumpingImg" class="abcd">
+                <h3>bungee jump</h3>
+                <p>Bungee jumping is an activity that involves a person jumping from a great height while connected to a
+                    large elastic cord.</p>
+                <a href="https://en.wikipedia.org/wiki/Bungee_jumping" class="btn">read more</a>
+            </div>
+
+            <div class="box">
+                <img src="image/category-2.jpg" alt="ZipLinesImg" class="abcd">
+                <h3>zip lines</h3>
+                <p>A zip-line, zip line, zip-wire, or flying fox is a pulley suspended on a cable, usually made of
+                    stainless steel, mounted on a slope.</p>
+                <a href="https://en.wikipedia.org/wiki/Zip_line" class="btn">read more</a>
+            </div>
+
+            <div class="box">
+                <img src="image/category-4.jpg" alt="canoeingImg" class="abcd">
+                <h3>Canoeing</h3>
+                <p>Canoeing is an activity which involves paddling a canoe with a single-bladed paddle.</p>
+                <a href="https://en.wikipedia.org/wiki/Canoeing" class="btn">read more</a>
+            </div>
+        </div>
+    </section>
+    <!-- adventures section end -->
+
+    <!-- packages section -->
+
+    <section id="packages">
+        <div class="container">
+            <span class="tile">P</span>
+            <span class="tile">A</span>
+            <span class="tile">C</span>
+            <span class="tile">K</span>
+            <span class="tile">A</span>
+            <span class="tile">G</span>
+            <span class="tile">E</span>
+            <span class="tile">S</span>
+        </div>
+    </section>
+
+    <!-- end pakages -->
+
+    <!-- packages2  -->
+
+    <section class="package2" id="package">
+        <div class="pack5-content">
+
+            <div class="text-block">
+                <h1>Forigen trip</h1>
+            </div>
+
+            <a href="eygp.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pack5.1.jpg" alt="">
+                        <h3>Egypt</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="vietnam.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pac2.3.jpg" alt="">
+                        <h3>Vietnam</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="thailand.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pac2.4.webp" alt="">
+                        <h3>Thailand</h3>
+                    </div>
+                </div>
+            </a>
+            <a href="bali1.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pack5.2.jpg" alt="">
+                        <h3>Bali</h3>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+    <br><br>
+
+    <!-- end package 2 -->
+
+
+    <!-- packages 3 -->
+
+    <section class="package2" id="package">
+
+        <div class="package2-content">
+            <div class="text-block">
+                <h1>India Trip<h1>
+            </div>
+
+            <a href="agra.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/agra.jpg" alt="">
+                        <h3> agra </h3>
+                    </div>
+                </div>
+            </a>
+
+            <a href="goa.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pack2.2.jpg" alt="">
+                        <h3>Goa</h3>
+                    </div>
+                </div>
+            </a>
+
+            <a href="kerela.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pac2.3.jpg" alt="">
+                        <h3>Karala</h3>
+                    </div>
+                </div>
+            </a>
+
+            <a href="tamilnadu.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pac2.4.webp" alt="">
+                        <h3>Tamil Nadu</h3>
+                    </div>
+                </div>
+            </a>
+
+            <a href="kashmir.html">
+                <div class="box">
+                    <div class="image">
+                        <img src="image/pac2.5.jpg" alt="">
+                        <h3>Kashmir</h3>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <br>
+        <br>
+
+        <div class="hello">
+            <a href="pack.html" class="btn" id="exm" style="width: 18rem;">Explore more</a>
+        </div>
+        <br>
+    </section>
+
+    <!-- end packages 3 -->
+
+
+
+    <!-- footer -->
+    <section class="footer">
+
+        <div class="box-container">
+
+            <div class="box">
+                <h3>Quick links</h3>
+                <a href="#home">home</a>
+                <a href="#packages">packages</a>
+                <a href="#category">Adventures</a>
+            </div>
+
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="tel:+919979453400" id="contact1"> <i class="fas fa-phone"></i> +91 9979453400 </a>
+                <a href="mailto: dharmikrajodiya004@.com"> <i class="fas fa-envelope"></i> dharmikrajodiya004@gmail.com
+                </a>
+                <a href="#"> <i class="fas fa-map"></i> Surat, India - 226010 </a>
+            </div>
+
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="https://www.facebook.com/ppsuni/"> <i class="fab fa-facebook-f"></i> Facebook </a>
+                <a href="https://www.youtube.com/@PPSavaniUniversityofficial"> <i class="fab fa-youtube"></i> Youtube
+                </a>
+                <a href="https://www.instagram.com/ppsavaniuniversity/"> <i class="fab fa-instagram"></i> instagram </a>
+            </div>
+
+    </section>
+
+
+
+    <script>
+        function getParameterByName(name, url = window.location.href) {
+            name = name.replace(/[\[\]]/g, '\\$&');
+            var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                results = regex.exec(url);
+            if (!results) return null;
+            if (!results[2]) return '';
+            return decodeURIComponent(results[2].replace(/\+/g, ' '));
+        }
+
+        function updateNavbar() {
+            const loginLink = document.getElementById('login-link');
+            const profileLink = document.getElementById('profile-link');
+            const isLoggedIn = getParameterByName('login') === 'success'; // Check for query parameter
+
+            if (isLoggedIn) {
+                loginLink.style.display = 'none';
+                profileLink.style.display = 'inline';
+            } else {
+                loginLink.style.display = 'inline';
+                profileLink.style.display = 'none';
+            }
+        }
+
+        function logout() {
+            const loginLink = document.getElementById('login-link');
+            const profileLink = document.getElementById('profile-link');
+
+            // On logout, show login and hide profile
+            loginLink.style.display = 'inline';
+            profileLink.style.display = 'none';
+
+            // OPTIONAL: Also hide the dropdown menu
+            document.querySelector('.profile-dropdown').style.display = 'none';
+
+            // OPTIONAL: Remove login query from URL if you want
+            // history.replaceState(null, '', window.location.pathname);
+
+            alert('You have been logged out!');
+        }
+
+        updateNavbar(); // Call on page load
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,434 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+  }
+  
+  html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 2rem 9%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    background: transparent;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .header.hidden {
+    transform: translateY(-100%);
+  }
+  
+  .header.active {
+    background: #fff;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.5);
+  }
+  
+  .header .logo {
+    margin-right: auto;
+    font-size: 2.5rem;
+    color: black;
+    font-weight: bolder;
+  }
+  
+
+
+.header .login-mobile {
+    display: none;
+  }
+  
+  .header .navbar a {
+    margin-left: 2rem;
+    font-size: 1.7rem;
+    color: black;
+  }
+  
+  .header .navbar a:hover {
+    color: green;
+  }
+  
+  .header .navbar #nav-close {
+    font-size: 5rem;
+    cursor: pointer;
+    color: black;
+    display: none;
+  }
+  
+  .header .icons a,
+  .header .icons div {
+    font-size: 2.5rem;
+    margin-left: 2rem;
+    cursor: pointer;
+    color: black;
+  }
+  
+  .header.icons a:hover,
+  .header.icons div:hover {
+    color: green;
+  }
+
+
+  .footer {
+    background: -webkit-gradient(linear,
+        left top,
+        left bottom,
+        from(rgba(0, 0, 0, 0.5)),
+        to(rgba(0, 0, 0, 0.5))),
+      url(../image/footer.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-left: 5rem;
+  }
+  
+  .footer .box-container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (minmax(25rem, 1fr)) [auto-fit];
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 1.5rem;
+  }
+
+ 
+  .footer .box-container .box h3 {
+    font-size: 2rem;
+    padding: 1.5rem 0;
+    color: #fff;
+  }
+  
+  .footer .box-container .box a {
+    display: block;
+    font-size: 1.4rem;
+    color: #fff;
+    padding: 1rem 0;
+  }
+  
+  .footer .box-container .box a i {
+    color: #219150;
+    padding-right: 0.5rem;
+  }
+  
+  .footer .box-container .box a:hover {
+    color: #219150;
+  }
+  
+  .footer .box-container .box a:hover i {
+    padding-right: 2rem;
+  }
+
+
+  /* Package.html */
+
+.package-body {
+    position: relative;
+    background-color: #fdf5f5;
+    color: rgb(2, 2, 2);
+}
+
+.package-heading {
+  background-color: #151515;
+  background-image: url("https://images.pexels.com/photos/346286/panorama-miami-florida-water-346286.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+    padding: 100px;  
+}
+.package-heading h1 {
+    margin-top: 20px;
+    font-size: 40px;
+    color: white;
+}
+
+.package-heading p{
+    color: white;
+    
+}
+
+.package3 {
+    display: grid;
+    padding: 10px;
+    gap: 0px;
+}
+
+.package-title {
+    text-align: center;
+}
+
+
+.package-title h2 {
+    font-size: 30px;
+    font-weight: 650;
+    padding-bottom: 10px;
+    line-height: 2;
+}
+
+.pack3-content {
+    background-color: #fdf5f5;
+    border-radius: 15px;
+    box-shadow: 10px 10px 15px #3b3737;
+    background: linear-gradient(#445056, #47addd 45%, #fff 45%, #fff 100%);
+    padding: 25px;
+    padding-right: 50px;
+    display: flex;
+    margin-top: 5px;
+    margin-left: 149px;
+    margin-right: 149px;
+    margin-bottom: 1px;
+    gap: 15px;
+}
+
+.pack4-content {
+    background-color: #fdf5f5;
+    border-radius: 15px;
+    box-shadow: 10px 10px 15px #3b3737;
+    background-image: url('https://images.pexels.com/photos/255381/pexels-photo-255381.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    padding: 25px;
+    padding-right: 50px;
+    display: flex;
+    margin-top: 5px;
+    margin-left: 149px;
+    margin-right: 149px;
+    margin-bottom: 1px;
+    gap: 15px;
+}
+
+.dfdf{
+  color: white;
+}
+
+.pack4-content h4{
+    text-align: center;
+}
+
+.text-block1 {
+    color: #fdf5f5;
+    position: static;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.image-pac {
+    margin-top: 50px;
+    transition: all 0.3s cubic-bezier(0.445, 0.05, 0.55, 0.95);
+    cursor: pointer;
+}
+
+.image-pac img {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+}
+
+.image-pac h3 {
+    color: rgb(16, 16, 16);
+    position: static;
+    font-size: 11px;
+    font-weight: 500;
+    text-align: center;
+    bottom: 10px;
+    right: 25px;
+}
+
+.image-pac:hover{
+    filter: brightness(120%);
+    transform: scale(1.03);
+  
+}
+
+
+.text-block1 h3{
+  font-size: 20px;
+  font-family: Arial Black;
+}
+
+.text-block1 p{
+  font-size: 12px;
+  font-family: Arial Black;
+}
+
+.package-heading h1, .package-heading p{
+  font-family: Arial Black;
+}
+
+.btn {
+  margin-top: 1rem;
+  display: inline-block;
+  border: 0.2rem solid black;
+  color: black;
+  cursor: pointer;
+  background: none;
+  font-size: 1.7rem;
+  padding: 1rem 3rem;
+  border-radius: 40px;
+  top: 100%;
+  left: 100;
+}
+.btn:hover {
+  top: 30px;
+  left: 30px;
+  background: black;
+  color: white;
+}
+
+.bunner{
+  display: flex;
+  justify-content: center;
+}
+#question{
+  font-family: "Poppins", sans-serif;
+  height: 12%;
+  width: 100%;
+  border: 2px #445056 solid;
+  border-radius: 0.75rem;
+  font-size: 18px;
+  padding: 10px;
+  line-height: 1.5;
+}
+
+
+hr {
+  border: 1px solid #ccc;
+  margin: 10px 0;
+}
+@media (max-width: 768px) {
+
+    /* .header .navbar {
+      position: fixed;
+      top: 0;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      left: -100%;
+      width: 80%;
+      transform: translateX(-100%);
+      background: white;
+      z-index: 10000;
+      max-width: 35rem;
+      height: 100%;
+      display: flex;
+      flex-flow: column;
+      align-items: center;
+      justify-content: center;
+    } */
+    .header .navbar {
+      display: none;
+      /* Hide the entire navbar on mobile */
+      position: fixed;
+      top: 0;
+      left: -100%;
+      /* Hidden by default */
+      width: 100%;
+      /* Occupy full screen */
+      height: 100%;
+      background: white;
+      /* Or your desired background color */
+      z-index: 10000;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+      /* Smooth transition */
+    }
+  
+    .header .navbar a {
+      margin: 1rem 0;
+      /* Space between links */
+      font-size: 2rem;
+      /* Larger font size on mobile */
+      display: block;
+      /* Make links stack vertically */
+      text-align: center;
+    }
+  
+    .header .navbar.active {
+      display: flex;
+      left: 0;
+      box-shadow: 0 0 0 100vw rgba(0, 0, 0, 0.8);
+      transform: translateX(0);
+    }
+  
+    .haeader .navbar a:hover {
+      color: green;
+    }
+  
+    /* .header .navbar a {
+      margin: 1rem 0;
+      font-size: 3rem;
+    } */
+    .header .navbar #nav-close {
+      position: absolute;
+      top: 1rem;
+      right: 2rem;
+      font-size: 3rem;
+      /* Make the close icon a bit bigger */
+      display: block;
+    }
+  
+    .header .login-mobile {
+      /* Style for the login button */
+      display: block;
+      font-size: 1.7rem;
+      color: black;
+      margin-left: auto;
+      /* Push to the right */
+      margin-right: 2rem;
+      text-decoration: none;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+  
+    .header .login-mobile:hover {
+      color: green;
+    }
+  
+    .header .icons a,
+    .header .icons div {
+      display: none;
+    }
+
+    .pack3-content,.pack4-content{
+      flex-direction: column;
+      width: 70%;
+      margin: auto;
+    }
+}  
+
+
+
+@media (max-width: 450px) {
+    html {
+      font-size: 50%;
+    }
+  
+    /* .heading {
+      font-size: 3rem;
+    } */
+    .header a {
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+  
+    .header .navbar {
+      display: none;
+    }
+}
+
+
+
+
